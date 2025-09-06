@@ -1,5 +1,4 @@
 # NETWORK-TRAFFIC-ANALYZER
-# Network Traffic Analyzer - Advanced Version
 
 ## Overview
 
